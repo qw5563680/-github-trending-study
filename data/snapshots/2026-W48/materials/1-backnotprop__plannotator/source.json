@@ -1,0 +1,100 @@
+{
+  "full_name": "backnotprop/plannotator",
+  "html_url": "https://github.com/backnotprop/plannotator",
+  "fetched_at": "2026-11-23 16:23（北京时间）",
+  "kind": "full",
+  "default_branch": "main",
+  "homepage": "https://plannotator.ai",
+  "head_sha": "21f91ba1d8e526fdba1bfb5163b69c57ce699c4e",
+  "head_commit_date": "2026-11-23T07:28:13Z",
+  "head_commit_url": "https://github.com/backnotprop/plannotator/commit/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/backnotprop/plannotator/blob/main/README.md",
+    "sha": "b8de95afdf52a703d9013c6ee51bbb5d22f44b18",
+    "truncated": false
+  },
+  "latest_release": "v0.29.2",
+  "release_count_saved": 5,
+  "docs_saved": [
+    {
+      "saved_as": "docs/docs__agent-guides__guides-and-shared-ui.md",
+      "original_path": "docs/agent-guides/guides-and-shared-ui.md",
+      "truncated": true,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/docs/agent-guides/guides-and-shared-ui.md"
+    },
+    {
+      "saved_as": "docs/docs__agent-guides__inbox-files-and-guides.md",
+      "original_path": "docs/agent-guides/inbox-files-and-guides.md",
+      "truncated": true,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/docs/agent-guides/inbox-files-and-guides.md"
+    },
+    {
+      "saved_as": "docs/spec__README.md",
+      "original_path": "spec/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/spec/README.md"
+    },
+    {
+      "saved_as": "docs/apps__hook__README.md",
+      "original_path": "apps/hook/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/apps/hook/README.md"
+    },
+    {
+      "saved_as": "docs/apps__codex__README.md",
+      "original_path": "apps/codex/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/apps/codex/README.md"
+    },
+    {
+      "saved_as": "docs/apps__relay__README.md",
+      "original_path": "apps/relay/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/apps/relay/README.md"
+    },
+    {
+      "saved_as": "docs/apps__gemini__README.md",
+      "original_path": "apps/gemini/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/apps/gemini/README.md"
+    },
+    {
+      "saved_as": "docs/packages__ui__README.md",
+      "original_path": "packages/ui/README.md",
+      "truncated": true,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/packages/ui/README.md"
+    },
+    {
+      "saved_as": "docs/apps__copilot__README.md",
+      "original_path": "apps/copilot/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/apps/copilot/README.md"
+    },
+    {
+      "saved_as": "docs/scripts__dast__README.md",
+      "original_path": "scripts/dast/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/scripts/dast/README.md"
+    },
+    {
+      "saved_as": "docs/apps__kiro-cli__README.md",
+      "original_path": "apps/kiro-cli/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/apps/kiro-cli/README.md"
+    },
+    {
+      "saved_as": "docs/apps__qwen-code__README.md",
+      "original_path": "apps/qwen-code/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/backnotprop/plannotator/blob/21f91ba1d8e526fdba1bfb5163b69c57ce699c4e/apps/qwen-code/README.md"
+    }
+  ],
+  "files_saved": [
+    "repo.json",
+    "official-readme.md",
+    "releases.json",
+    "tree.txt"
+  ],
+  "errors": []
+}
