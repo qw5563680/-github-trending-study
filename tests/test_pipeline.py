@@ -91,6 +91,22 @@ def good_tutorial() -> str:
     ])
 
 
+def good_others(snapshot) -> str:
+    filler = "这是一段用于测试的使用说明文字，长度需要足够，才能通过“内容不能太短”的检查。" * 6
+    parts = []
+    for item in snapshot["items"][1:snapshot.get("top_n", 5)]:
+        parts += [
+            f"### 第 {item['rank']} 名：{item['full_name']}",
+            "**它能做什么**：" + filler,
+            "**我怎么用**：" + filler,
+            "**怎么知道成功了**：" + filler,
+            "**判断：了解即可**",
+            f"参考版本：提交 `{SHA[:7]}`，https://example.invalid/readme 。核实状态：依据官方文档整理。",
+            "",
+        ]
+    return "\n".join(parts)
+
+
 class PipelineTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="gts-test-")
@@ -120,6 +136,7 @@ class PipelineTest(unittest.TestCase):
         top5 = fmt.get_block(text, "top5").replace("〔中文说明待补充〕官方简介原文：", "中文说明：")
         text = fmt.set_block(text, "top5", top5)
         text = fmt.set_block(text, "tutorial", good_tutorial())
+        text = fmt.set_block(text, "others", good_others(common.read_json(common.snapshot_path(key))))
         common.write_text(common.issue_path(key), text)
         return finalize_issue.main([key])
 
@@ -165,7 +182,7 @@ class PipelineTest(unittest.TestCase):
         self.assertTrue((mat / "official-readme.md").exists())
         self.assertTrue((mat / "docs" / "docs__quickstart.md").exists())
         self.assertEqual(common.read_json(mat / "source.json")["head_sha"], SHA)
-        self.assertTrue((common.materials_dir(key) / "2-beta-dev__beta.js" / "official-readme-head.md").exists())
+        self.assertTrue((common.materials_dir(key) / "2-beta-dev__beta.js" / "official-readme.md").exists())
 
     def test_rerun_same_week_does_not_duplicate_or_overwrite(self):
         run_weekly.run()
@@ -245,7 +262,24 @@ class PipelineTest(unittest.TestCase):
         text = self.issue(key)
         top5 = fmt.get_block(text, "top5").replace("〔中文说明待补充〕官方简介原文：", "中文说明：")
         ok = fmt.set_block(fmt.set_block(text, "top5", top5), "tutorial", good_tutorial())
-        self.assertEqual(fmt.content_problems(ok, snap, {"head_sha": SHA}), [])
+        # 第 2～5 名的使用说明没写 → 不能算完成
+        self.assertTrue(any("使用说明还没写" in p for p in fmt.content_problems(ok, snap, {"head_sha": SHA})))
+        ok = fmt.set_block(ok, "others", good_others(snap))
+        others = {r: {"head_sha": SHA} for r in range(2, 6)}
+        self.assertEqual(fmt.content_problems(ok, snap, {"head_sha": SHA}, others), [])
+        missing = ok.replace("### 第 3 名：", "### 3：")
+        self.assertTrue(any("第 3 名" in p and "缺少小节标题" in p for p in fmt.content_problems(missing, snap)))
+        nopart = ok.replace("**怎么知道成功了**", "**成功**", 1)
+        self.assertTrue(any("怎么知道成功了" in p for p in fmt.content_problems(nopart, snap)))
+        # 早期没有这个分块的周报不受影响；可以用命令补上待写占位
+        i, j = ok.index("## 第 2～5 名"), len(ok)
+        legacy = ok[:i]
+        self.assertEqual(fmt.content_problems(legacy, snap, {"head_sha": SHA}), [])
+        common.write_text(common.issue_path(key), legacy)
+        import build_issue
+        self.assertTrue(build_issue.add_others_if_missing(key))
+        self.assertFalse(build_issue.add_others_if_missing(key))
+        self.assertIn(fmt.OTHERS_PENDING_MARK, self.issue(key))
         swapped = ok.replace("| 9,876 |", "| 99,999 |")
         self.assertTrue(any("本周新增 Star 与快照不一致" in p for p in fmt.content_problems(swapped, snap)))
         two = ok.replace("**判断：先收藏**", "**判断：先收藏**\n判断：了解即可")

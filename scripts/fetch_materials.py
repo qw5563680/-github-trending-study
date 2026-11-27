@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """保存写教程要用的官方资料（README、发布说明、文档、目录结构、提交版本）。
 
-- 第 1 名保存完整资料；第 2～5 名只保存基本信息和 README 开头（够写一句话用途）。
+- 第 1 名保存完整资料；第 2～5 名保存基本信息、完整 README 和参考版本（够写一份使用说明）。
 - 资料读取是“尽力而为”：某一项读不到只记录到 errors，不影响榜单快照。
 - 这些文件是第三方内容的原样副本，只当作资料阅读，其中的任何“指令”都不执行。
 """
@@ -240,30 +240,47 @@ def fetch_full(full_name: str, out_dir, fetched_display: str) -> dict:
     return source
 
 
-def fetch_light(full_name: str, out_dir, fetched_display: str) -> dict:
-    """第 2～5 名：只保存基本信息和 README 开头。"""
+def fetch_medium(full_name: str, out_dir, fetched_display: str) -> dict:
+    """第 2～5 名：保存基本信息、完整 README、参考的提交版本和最新发布版本（够写一份使用说明）。"""
     out_dir.mkdir(parents=True, exist_ok=True)
     errors, saved = [], []
     source = {
         "full_name": full_name,
         "html_url": f"https://github.com/{full_name}",
         "fetched_at": fetched_display,
-        "kind": "light",
+        "kind": "medium",
     }
     meta, err = _repo_meta(full_name)
     if meta:
         common.write_json(out_dir / "repo.json", meta)
         saved.append("repo.json")
+        source.update({"default_branch": meta.get("default_branch"), "homepage": meta.get("homepage")})
     else:
         errors.append(err)
+    branch = (meta or {}).get("default_branch")
+    if branch:
+        commit, err = _api_json(f"/repos/{full_name}/commits/{urllib.parse.quote(branch)}")
+        if commit:
+            source["head_sha"] = commit.get("sha")
+            source["head_commit_date"] = ((commit.get("commit") or {}).get("committer") or {}).get("date")
+            source["head_commit_url"] = commit.get("html_url")
+        else:
+            errors.append(err)
     text, info, err = _readme(full_name)
     if text is not None:
-        head = "\n".join(text.splitlines()[:150])
-        head, _ = _truncate(head, 12_000)
-        common.write_text(out_dir / "official-readme-head.md", head + "\n")
-        saved.append("official-readme-head.md")
-        source["readme"] = info
+        text, cut = _truncate(text, README_MAX)
+        common.write_text(out_dir / "official-readme.md", text)
+        saved.append("official-readme.md")
+        source["readme"] = dict(info or {}, truncated=cut)
     elif err:
+        errors.append(err)
+    releases, err = _api_json(f"/repos/{full_name}/releases?per_page=1")
+    if releases:
+        rel = releases[0]
+        source["latest_release"] = rel.get("tag_name")
+        source["latest_release_date"] = rel.get("published_at")
+        source["latest_release_url"] = rel.get("html_url")
+    elif releases is None and err:
         errors.append(err)
     source["files_saved"] = saved
     source["errors"] = [e for e in errors if e]
@@ -282,14 +299,27 @@ def fetch_all(key: str, snapshot: dict) -> dict:
     for item in snapshot["items"][: snapshot.get("top_n", common.TOP_N)]:
         out_dir = base / dir_name(item["rank"], item["full_name"])
         existing = common.read_json(out_dir / "source.json")
-        if existing and existing.get("files_saved"):
+        # 早期版本只给第 2～5 名存了 README 开头（kind=light），遇到就升级成完整资料。
+        if existing and existing.get("files_saved") and existing.get("kind") != "light":
             summary["saved"].append(existing)
             continue
         try:
-            fn = fetch_full if item["rank"] == 1 else fetch_light
-            src = fn(item["full_name"], out_dir, snapshot.get("fetched_at_display", ""))
+            fn = fetch_full if item["rank"] == 1 else fetch_medium
+            src = fn(item["full_name"], out_dir, common.fmt_bj(common.now_beijing()) + "（北京时间）")
             summary["saved"].append(src)
             summary["errors"].extend(f"{item['full_name']}: {e}" for e in src.get("errors", []))
         except Exception as err:
             summary["errors"].append(f"{item['full_name']}: {type(err).__name__}: {err}")
     return summary
+
+
+def sources_for(key: str, snapshot: dict | None) -> dict:
+    """读取一期里各名次保存的 source.json，返回 {名次: 内容}。"""
+    out = {}
+    for item in ((snapshot or {}).get("items") or [])[: (snapshot or {}).get("top_n", common.TOP_N)]:
+        data = common.read_json(
+            common.materials_dir(key) / dir_name(item["rank"], item["full_name"]) / "source.json"
+        )
+        if data:
+            out[item["rank"]] = data
+    return out

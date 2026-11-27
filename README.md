@@ -1,16 +1,18 @@
 # 📚 GitHub 热门项目学习周报
 
-每周一自动抓取 [GitHub Trending 周榜（全部语言）](https://github.com/trending?since=weekly)，用中文大白话讲清榜首项目的三件事：**它能帮我做什么 → 我怎样用它完成一件具体的事 → 我怎么知道自己用成功了**。直接在这个网页上点开阅读，不用下载任何东西。
+每周一自动抓取 [GitHub Trending 周榜（全部语言）](https://github.com/trending?since=weekly)，用中文大白话讲清**前 5 名每个项目**的三件事（第 1 名讲得最细，还带一个小练习）：**它能帮我做什么 → 我怎样用它完成一件具体的事 → 我怎么知道自己用成功了**。直接在这个网页上点开阅读，不用下载任何东西。
 
-## 👉 [阅读最新一期：2026 年第 48 周｜榜首 backnotprop/plannotator](weekly/2026-W48.md)
+## 👉 [阅读最新一期：2026 年第 47 周｜榜首 GoogleChrome/modern-web-guidance-src](weekly/2026-W47.md)
 
-榜单抓取于 2026-11-23 16:23（北京时间）；教程完成于 2026-11-27 18:39（北京时间）。
+榜单抓取于 2026-11-17 04:00（北京时间）；教程完成于 2026-11-17 04:27（北京时间）。
+
+> ⏳ **本期正在整理：2026 年第 48 周**（榜首 backnotprop/plannotator）—— 已标记完成但没有通过完整性检查（第 2 名及之后几名的使用说明还没写）。[先看榜单快照](weekly/2026-W48.md)。上面的“最新一期”仍指向上一期完整周报。
 
 ## 历史周报（新的在前）
 
 | 期数 | 榜单抓取时间（北京时间） | 抓取时的第 1 名 | 状态 |
 |---|---|---|---|
-| [2026 年第 48 周（11 月 23 日—11 月 29 日）](weekly/2026-W48.md) | 2026-11-23 16:23 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | ✅ 完整周报 |
+| [2026 年第 48 周（11 月 23 日—11 月 29 日）](weekly/2026-W48.md) | 2026-11-23 16:23 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | ⏳ 整理中（未通过完整性检查） |
 | [2026 年第 47 周（11 月 16 日—11 月 22 日）](weekly/2026-W47.md) | 2026-11-17 04:00 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | ✅ 完整周报 |
 
 ## 自动更新状态

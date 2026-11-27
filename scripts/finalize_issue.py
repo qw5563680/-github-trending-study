@@ -48,7 +48,7 @@ def main(argv: list[str]) -> int:
     if snap is None:
         print(f"✗ 找不到这一期的榜单快照：{common.snapshot_path(key)}")
         return 1
-    problems = fmt.content_problems(text, snap, source)
+    problems = fmt.content_problems(text, snap, source, fetch_materials.sources_for(key, snap))
     if problems:
         print(f"✗ {key} 还不能标记为完成，发现 {len(problems)} 个问题：")
         for p in problems:

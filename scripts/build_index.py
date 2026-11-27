@@ -57,7 +57,9 @@ def collect() -> list[dict]:
                         / fetch_materials.dir_name(1, snap["items"][0]["full_name"])
                         / "source.json"
                     )
-                info["problems"] = fmt.content_problems(text, snap, source)
+                info["problems"] = fmt.content_problems(
+                    text, snap, source, fetch_materials.sources_for(key, snap)
+                )
                 info["state"] = "complete" if not info["problems"] else "invalid"
             else:
                 info["state"] = "pending"
@@ -74,7 +76,7 @@ def render(issues: list[dict], run_log: list[dict]) -> str:
         "# 📚 GitHub 热门项目学习周报",
         "",
         "每周一自动抓取 [GitHub Trending 周榜（全部语言）](https://github.com/trending?since=weekly)，"
-        "用中文大白话讲清榜首项目的三件事：**它能帮我做什么 → 我怎样用它完成一件具体的事 → "
+        "用中文大白话讲清**前 5 名每个项目**的三件事（第 1 名讲得最细，还带一个小练习）：**它能帮我做什么 → 我怎样用它完成一件具体的事 → "
         "我怎么知道自己用成功了**。直接在这个网页上点开阅读，不用下载任何东西。",
         "",
     ]
@@ -97,7 +99,7 @@ def render(issues: list[dict], run_log: list[dict]) -> str:
         elif item["state"] == "snapshot_only":
             why = "榜单已保存，周报文件还没生成（下次自动运行会补上）"
         else:
-            why = "榜单和官方资料已保存，榜首深度教程还没写完"
+            why = "榜单和官方资料已保存，教程还没写完"
         target = (
             f"weekly/{item['key']}.md" if item["has_file"] else f"data/snapshots/{item['key']}/trending.json"
         )

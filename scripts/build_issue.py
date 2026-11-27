@@ -40,7 +40,7 @@ def repo_slug() -> str:
 def fill_instruction(key: str) -> str:
     return (
         f"请打开仓库 {repo_slug()}，先完整阅读 WRITING_GUIDE.md，然后补全 weekly/{key}.md "
-        "这一期的榜首深度教程；按指南自检通过后运行收尾脚本、更新首页，并推送到 main 分支。"
+        "这一期还没写完的部分（榜首深度教程、第 2～5 名的使用说明）；按指南自检通过后运行收尾脚本、更新首页，并推送到 main 分支。"
     )
 
 
@@ -159,8 +159,45 @@ def render_pending(key: str, snapshot: dict, materials: dict | None) -> str:
         "> ```",
         fmt.marker("tutorial", "end"),
         "",
+        others_section(key, snapshot),
     ]
     return "\n".join(out)
+
+
+def others_section(key: str, snapshot: dict) -> str:
+    """第 2 名及之后几名“使用说明”的待写占位块（含分块标记）。"""
+    rest = [it for it in snapshot["items"][: snapshot.get("top_n", common.TOP_N)] if it["rank"] >= 2]
+    last = rest[-1]["rank"] if rest else 2
+    names = "、".join(it["full_name"] for it in rest)
+    return "\n".join([
+        f"## 第 2～{last} 名：每个项目怎么用",
+        "",
+        fmt.marker("others", "start"),
+        fmt.OTHERS_PENDING_MARK,
+        f"> **使用说明：待生成**（{names}）",
+        ">",
+        f"> 这几个项目的官方资料已保存在 [`data/snapshots/{key}/materials`](../data/snapshots/{key}/materials)，使用说明还没有写。",
+        "> 如果过了大半天这里仍是“待生成”，打开 <https://claude.ai/code> 新建一个会话，把下面这句话原样发过去即可：",
+        ">",
+        "> ```text",
+        f"> {fill_instruction(key)}",
+        "> ```",
+        fmt.marker("others", "end"),
+        "",
+    ])
+
+
+def add_others_if_missing(key: str) -> bool:
+    """给早期没有“第 2～5 名使用说明”分块的周报补上待写占位。已有则不动。"""
+    path = common.issue_path(key)
+    snapshot = common.read_json(common.snapshot_path(key))
+    if not path.exists() or not snapshot:
+        return False
+    text = path.read_text(encoding="utf-8")
+    if fmt.get_block(text, "others") is not None:
+        return False
+    common.write_text(path, text.rstrip("\n") + "\n\n" + others_section(key, snapshot))
+    return True
 
 
 def create_if_missing(key: str, snapshot: dict, materials: dict | None) -> bool:
@@ -170,3 +207,13 @@ def create_if_missing(key: str, snapshot: dict, materials: dict | None) -> bool:
         return False
     common.write_text(path, render_pending(key, snapshot, materials))
     return True
+
+
+if __name__ == "__main__":
+    import sys
+
+    if len(sys.argv) == 3 and sys.argv[1] == "--add-others" and common.KEY_RE.match(sys.argv[2]):
+        changed = add_others_if_missing(sys.argv[2])
+        print("已补上“第 2～5 名使用说明”的待写占位" if changed else "没有改动（已有该分块，或找不到这一期）")
+    else:
+        print("用法：python3 scripts/build_issue.py --add-others <期号>")

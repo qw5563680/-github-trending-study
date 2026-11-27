@@ -14,6 +14,9 @@ import re
 STATUS_RE = re.compile(r"<!-- gts:status=(\w+) -->")
 COMPLETED_RE = re.compile(r"<!-- gts:completed=([^>]*?) -->")
 PENDING_MARK = "<!-- gts:tutorial:pending -->"
+OTHERS_PENDING_MARK = "<!-- gts:others:pending -->"
+OTHERS_PARTS = ("它能做什么", "我怎么用", "怎么知道成功了")
+OTHERS_MIN_LEN = 350
 VERDICTS = ("值得现在动手", "先收藏", "了解即可")
 VERIFY_LABELS = ("实际运行成功", "依据官方文档整理", "尚未验证")
 
@@ -75,7 +78,8 @@ def _digits(text) -> str:
     return re.sub(r"\D", "", str(text or ""))
 
 
-def content_problems(text: str, snapshot: dict | None, source: dict | None = None) -> list[str]:
+def content_problems(text: str, snapshot: dict | None, source: dict | None = None,
+                     other_sources: dict | None = None) -> list[str]:
     """检查一期周报的内容是否完整。返回问题列表；空列表表示通过。"""
     problems = []
 
@@ -157,4 +161,51 @@ def content_problems(text: str, snapshot: dict | None, source: dict | None = Non
     for leftover in ("____", "待生成", "待补充", "TODO"):
         if leftover in tut:
             problems.append(f"教程里还留着未填写的占位内容：{leftover}")
+    problems.extend(others_problems(text, snapshot, other_sources))
+    return problems
+
+
+def others_problems(text: str, snapshot: dict | None, other_sources: dict | None = None) -> list[str]:
+    """检查第 2～5 名的使用说明。早期周报没有这个分块，不检查。"""
+    block = get_block(text, "others")
+    if block is None or not snapshot:
+        return []
+    if OTHERS_PENDING_MARK in block:
+        return ["第 2 名及之后几名的使用说明还没写"]
+    problems = []
+    items = [it for it in snapshot["items"][: snapshot.get("top_n", 5)] if it["rank"] >= 2]
+    heads = []
+    for item in items:
+        m = re.search(
+            r"^###\s*第\s*%d\s*名[:：].*%s.*$" % (item["rank"], re.escape(item["full_name"])),
+            block, re.M,
+        )
+        heads.append(m)
+        if not m:
+            problems.append(f"缺少小节标题：### 第 {item['rank']} 名：{item['full_name']}")
+    starts = sorted(m.start() for m in heads if m)
+    for item, m in zip(items, heads):
+        if not m:
+            continue
+        later = [p for p in starts if p > m.start()]
+        body = block[m.end(): later[0] if later else len(block)]
+        label = f"第 {item['rank']} 名（{item['full_name']}）"
+        for part in OTHERS_PARTS:
+            if part not in body:
+                problems.append(f"{label}：缺少“{part}”这一部分")
+        if len(body.strip()) < OTHERS_MIN_LEN:
+            problems.append(f"{label}：使用说明过短（少于 {OTHERS_MIN_LEN} 字），像是没写完")
+        verdicts = re.findall(r"判断[:：]\s*\*{0,2}\s*(" + "|".join(VERDICTS) + r")", body)
+        if len(verdicts) != 1:
+            problems.append(f"{label}：必须有且只有一行“判断：值得现在动手／先收藏／了解即可”三选一")
+        if not any(v in body for v in VERIFY_LABELS):
+            problems.append(f"{label}：没有标明核实状态")
+        if "http" not in body:
+            problems.append(f"{label}：没有官方链接")
+        sha = ((other_sources or {}).get(item["rank"]) or {}).get("head_sha")
+        if sha and sha[:7] not in body:
+            problems.append(f"{label}：没有写参考的提交版本（应包含 {sha[:7]}）")
+    for leftover in ("____", "待生成", "待补充", "TODO"):
+        if leftover in block:
+            problems.append(f"第 2 名及之后的使用说明里还留着未填写的占位内容：{leftover}")
     return problems
