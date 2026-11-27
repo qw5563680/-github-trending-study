@@ -1,16 +1,25 @@
 {
   "full_name": "GoogleChrome/modern-web-guidance-src",
   "html_url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-  "fetched_at": "2026-11-23 16:23（北京时间）",
-  "kind": "light",
+  "fetched_at": "2026-11-27 18:43（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://goo.gle/modern-web-guidance",
+  "head_sha": "f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0",
+  "head_commit_date": "2026-11-27T09:54:11Z",
+  "head_commit_url": "https://github.com/GoogleChrome/modern-web-guidance-src/commit/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0",
   "readme": {
     "path": "README.md",
     "html_url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/main/README.md",
-    "sha": "7b1df9846fbdcc222b9846938b5656abce018b07"
+    "sha": "1516c3810b563a3685e9e06e499201e4e197476c",
+    "truncated": false
   },
+  "latest_release": "audit-data",
+  "latest_release_date": "2026-10-14T16:17:24Z",
+  "latest_release_url": "https://github.com/GoogleChrome/modern-web-guidance-src/releases/tag/audit-data",
   "files_saved": [
     "repo.json",
-    "official-readme-head.md"
+    "official-readme.md"
   ],
   "errors": []
 }

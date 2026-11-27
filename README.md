@@ -17,7 +17,7 @@
 
 ## 自动更新状态
 
-- 最近一次运行：2026-11-27 18:39（北京时间）· ✅ 本期深度教程已写完
+- 最近一次运行：2026-11-27 18:43（北京时间）· ✅ 本期已存在，没有重复生成 · [运行记录](https://github.com/qw5563680/-github-trending-study/actions/runs/45984516003)
 - 时间表：每周一北京时间 09:00，GitHub Actions 自动抓取榜单并保存官方资料（GitHub 的定时任务不保证准点，偶尔会晚几个小时）；10:10 由 Claude Code 云端定时任务写中文深度教程——如果那时榜单还没到，它会主动请求立刻抓取，不再干等。写作任务在周一 16:10、周二 10:10 和 16:10 还会各检查一次，补上没写成的。
 - 全部运行记录：[Actions 页面](https://github.com/qw5563680/-github-trending-study/actions) · 想立刻手动跑一次：[打开这个页面](https://github.com/qw5563680/-github-trending-study/actions/workflows/weekly.yml)，点右侧 **Run workflow**。
 - 同一周重复运行不会生成重复周报；抓取或写作失败不会改动已有周报。

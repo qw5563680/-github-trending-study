@@ -1,16 +1,25 @@
 {
   "full_name": "mvanhorn/last30days-skill",
   "html_url": "https://github.com/mvanhorn/last30days-skill",
-  "fetched_at": "2026-11-23 16:23（北京时间）",
-  "kind": "light",
+  "fetched_at": "2026-11-27 18:43（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": null,
+  "head_sha": "3fd946546afddc2096ab955f3abb223ed59f52ce",
+  "head_commit_date": "2026-11-27T04:06:40Z",
+  "head_commit_url": "https://github.com/mvanhorn/last30days-skill/commit/3fd946546afddc2096ab955f3abb223ed59f52ce",
   "readme": {
     "path": "README.md",
     "html_url": "https://github.com/mvanhorn/last30days-skill/blob/main/README.md",
-    "sha": "8c3c3e5d82c6159d7cbd6b9611c665416b761f37"
+    "sha": "aa8f48f89de2787778df09ac48b792f1dd4e169d",
+    "truncated": false
   },
+  "latest_release": "v4.8.0",
+  "latest_release_date": "2026-11-27T04:32:24Z",
+  "latest_release_url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0",
   "files_saved": [
     "repo.json",
-    "official-readme-head.md"
+    "official-readme.md"
   ],
   "errors": []
 }

@@ -1,16 +1,25 @@
 {
   "full_name": "alibaba/open-code-review",
   "html_url": "https://github.com/alibaba/open-code-review",
-  "fetched_at": "2026-11-23 16:23（北京时间）",
-  "kind": "light",
+  "fetched_at": "2026-11-27 18:43（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://open-codereview.ai",
+  "head_sha": "d4f568f71d3a9d5c5ec972791b1509e40cd31ad1",
+  "head_commit_date": "2026-11-25T14:11:07Z",
+  "head_commit_url": "https://github.com/alibaba/open-code-review/commit/d4f568f71d3a9d5c5ec972791b1509e40cd31ad1",
   "readme": {
     "path": "README.md",
     "html_url": "https://github.com/alibaba/open-code-review/blob/main/README.md",
-    "sha": "09245c00353c15e0d70d609636eaeef1c096a307"
+    "sha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
+    "truncated": false
   },
+  "latest_release": "v1.14.4",
+  "latest_release_date": "2026-11-26T02:35:15Z",
+  "latest_release_url": "https://github.com/alibaba/open-code-review/releases/tag/v1.14.4",
   "files_saved": [
     "repo.json",
-    "official-readme-head.md"
+    "official-readme.md"
   ],
   "errors": []
 }
