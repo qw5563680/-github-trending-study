@@ -5,12 +5,19 @@ name: 每周周榜快照
 
 on:
   schedule:
-    # 每周一 01:00（UTC）= 北京时间周一 09:00。GitHub 的定时任务可能晚几分钟到几十分钟才开始。
+    # 每周一 01:00（UTC）= 北京时间周一 09:00。GitHub 的定时任务不保证准点，实际出现过晚 7 个多小时的情况，
+    # 所以写作任务不依赖它准时：发现榜单缺失会主动请求抓取（见下面的 push 触发）。
     - cron: "0 1 * * 1"
     # 北京时间周一 09:35 自动补跑一次：09:00 那次如果被 GitHub 漏掉或榜单当时打不开，这里再试；
     # 如果本期已经保存成功，这次什么都不做，也不会产生新的提交。
     - cron: "35 1 * * 1"
   workflow_dispatch: # 手动运行入口：Actions 页面 → 每周周榜快照 → Run workflow
+  # 写作任务发现本周榜单还没保存时，会改动这个文件来“请求立刻抓取”（见 scripts/ensure_snapshot.py）。
+  # 由推送触发的运行不受定时任务延迟的影响。本工作流自己提交的内容不会再次触发它。
+  push:
+    branches: [main]
+    paths:
+      - "data/snapshot-request.txt"
 
 permissions:
   contents: write # 只需要把结果写回本仓库

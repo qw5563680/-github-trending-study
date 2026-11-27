@@ -86,7 +86,7 @@ def main() -> int:
         result, key = "error", common.issue_key(common.now_beijing())
         detail = f"运行出错：{type(err).__name__}: {err}"
     # 定时补跑时如果本期已经存在，就什么都不写（不产生多余的提交记录）。
-    quiet = result == "exists" and os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+    quiet = result == "exists" and os.environ.get("GITHUB_EVENT_NAME") in ("schedule", "push")
     if not quiet:
         try:
             run_log.append(result, key, detail)

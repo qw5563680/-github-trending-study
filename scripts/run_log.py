@@ -23,6 +23,7 @@ def trigger() -> str:
     return {
         "schedule": "定时（每周一）",
         "workflow_dispatch": "手动运行",
+        "push": "写作任务请求抓取",
     }.get(event or "", event or "本地/Claude 会话")
 
 
