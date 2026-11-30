@@ -1,0 +1,25 @@
+{
+  "full_name": "n8n-io/nod",
+  "html_url": "https://github.com/n8n-io/nod",
+  "fetched_at": "2026-11-30 17:12（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://nod.n8n.io/",
+  "head_sha": "423f170786cc9ce47085ef446795ae709e3ae573",
+  "head_commit_date": "2026-11-29T20:59:11Z",
+  "head_commit_url": "https://github.com/n8n-io/nod/commit/423f170786cc9ce47085ef446795ae709e3ae573",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/n8n-io/nod/blob/main/README.md",
+    "sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+    "truncated": false
+  },
+  "latest_release": "nod-v0.10.3",
+  "latest_release_date": "2026-11-27T17:52:18Z",
+  "latest_release_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.3",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

@@ -54,5 +54,13 @@
     "result": "exists",
     "detail": "2026 年第 48 周 的榜单和周报已经存在（第 1 名 backnotprop/plannotator），本次没有重复生成，也没有改动已有内容。",
     "run_url": "https://github.com/qw5563680/-github-trending-study/actions/runs/45984516003"
+  },
+  {
+    "time_beijing": "2026-11-30 17:12",
+    "issue": "2026-W49",
+    "trigger": "定时（每周一）",
+    "result": "created",
+    "detail": "已保存 2026 年第 49 周 的周榜快照，抓取时第 1 名是 backnotprop/plannotator。官方资料已保存。周报初稿已生成，榜首深度教程待生成。",
+    "run_url": "https://github.com/qw5563680/-github-trending-study/actions/runs/46388299926"
   }
 ]

@@ -1,0 +1,25 @@
+{
+  "full_name": "google-labs-code/stitch-skills",
+  "html_url": "https://github.com/google-labs-code/stitch-skills",
+  "fetched_at": "2026-11-30 17:12（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+  "head_sha": "39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+  "head_commit_date": "2026-11-30T05:13:50Z",
+  "head_commit_url": "https://github.com/google-labs-code/stitch-skills/commit/39e9ba2941c68c8ec50c00543680137ff5bf2bea",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/google-labs-code/stitch-skills/blob/main/README.md",
+    "sha": "e04cc601676a772474a023ba30e7064e6cf23dab",
+    "truncated": false
+  },
+  "latest_release": "v1.0",
+  "latest_release_date": "2026-05-18T18:02:32Z",
+  "latest_release_url": "https://github.com/google-labs-code/stitch-skills/releases/tag/v1.0",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}
