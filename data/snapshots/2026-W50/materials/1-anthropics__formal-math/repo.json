@@ -1,0 +1,16 @@
+{
+  "full_name": "anthropics/formal-math",
+  "html_url": "https://github.com/anthropics/formal-math",
+  "description": null,
+  "homepage": null,
+  "topics": [],
+  "license": "Apache-2.0",
+  "language": "Lean",
+  "stargazers_count_api": 2137,
+  "forks_count_api": 273,
+  "open_issues_count": 39,
+  "default_branch": "main",
+  "created_at": "2026-08-06T23:56:11Z",
+  "pushed_at": "2026-12-02T18:17:04Z",
+  "archived": false
+}

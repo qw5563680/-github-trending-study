@@ -1,0 +1,22 @@
+{
+  "full_name": "VoltAgent/awesome-design-md",
+  "html_url": "https://github.com/VoltAgent/awesome-design-md",
+  "fetched_at": "2026-12-07 10:11（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://getdesign.md/design-md-pro",
+  "head_sha": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+  "head_commit_date": "2026-12-06T17:23:54Z",
+  "head_commit_url": "https://github.com/VoltAgent/awesome-design-md/commit/7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/VoltAgent/awesome-design-md/blob/main/README.md",
+    "sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+    "truncated": false
+  },
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

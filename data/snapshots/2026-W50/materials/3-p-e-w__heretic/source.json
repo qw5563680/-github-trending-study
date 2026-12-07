@@ -1,0 +1,25 @@
+{
+  "full_name": "p-e-w/heretic",
+  "html_url": "https://github.com/p-e-w/heretic",
+  "fetched_at": "2026-12-07 10:11（北京时间）",
+  "kind": "medium",
+  "default_branch": "master",
+  "homepage": "https://heretic-project.org",
+  "head_sha": "cd315cbceb0232755a1e4402ac42a5ffb10398e1",
+  "head_commit_date": "2026-11-28T10:32:25Z",
+  "head_commit_url": "https://github.com/p-e-w/heretic/commit/cd315cbceb0232755a1e4402ac42a5ffb10398e1",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/p-e-w/heretic/blob/master/README.md",
+    "sha": "8537a794c6adc532172e7b85b4c7103c33d2534b",
+    "truncated": false
+  },
+  "latest_release": "v2.1.0",
+  "latest_release_date": "2026-11-08T07:14:03Z",
+  "latest_release_url": "https://github.com/p-e-w/heretic/releases/tag/v2.1.0",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

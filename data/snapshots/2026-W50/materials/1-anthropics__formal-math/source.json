@@ -1,0 +1,100 @@
+{
+  "full_name": "anthropics/formal-math",
+  "html_url": "https://github.com/anthropics/formal-math",
+  "fetched_at": "2026-12-07 10:10（北京时间）",
+  "kind": "full",
+  "default_branch": "main",
+  "homepage": null,
+  "head_sha": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "head_commit_date": "2026-12-02T18:16:55Z",
+  "head_commit_url": "https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/anthropics/formal-math/blob/main/README.md",
+    "sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+    "truncated": false
+  },
+  "latest_release": null,
+  "release_count_saved": 0,
+  "docs_saved": [
+    {
+      "saved_as": "docs/eth__README.md",
+      "original_path": "eth/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/eth/README.md"
+    },
+    {
+      "saved_as": "docs/vp-vnp__README.md",
+      "original_path": "vp-vnp/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/README.md"
+    },
+    {
+      "saved_as": "docs/zeta23__README.md",
+      "original_path": "zeta23/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/zeta23/README.md"
+    },
+    {
+      "saved_as": "docs/lattices__README.md",
+      "original_path": "lattices/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/README.md"
+    },
+    {
+      "saved_as": "docs/3sum-apsp__README.md",
+      "original_path": "3sum-apsp/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/3sum-apsp/README.md"
+    },
+    {
+      "saved_as": "docs/isp-hilbert-spaces__README.md",
+      "original_path": "isp-hilbert-spaces/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/README.md"
+    },
+    {
+      "saved_as": "docs/eth__proof__README.md",
+      "original_path": "eth/proof/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/eth/proof/README.md"
+    },
+    {
+      "saved_as": "docs/3sum-apsp__scripts__README.md",
+      "original_path": "3sum-apsp/scripts/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/3sum-apsp/scripts/README.md"
+    },
+    {
+      "saved_as": "docs/lattices__PaperDefs__README.md",
+      "original_path": "lattices/PaperDefs/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/PaperDefs/README.md"
+    },
+    {
+      "saved_as": "docs/lattices__CryptoDefs__README.md",
+      "original_path": "lattices/CryptoDefs/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/CryptoDefs/README.md"
+    },
+    {
+      "saved_as": "docs/lattices__PaperDetails__README.md",
+      "original_path": "lattices/PaperDetails/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/PaperDetails/README.md"
+    },
+    {
+      "saved_as": "docs/lattices__ConsistencyDefs__README.md",
+      "original_path": "lattices/ConsistencyDefs/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/ConsistencyDefs/README.md"
+    }
+  ],
+  "files_saved": [
+    "repo.json",
+    "official-readme.md",
+    "releases.json",
+    "tree.txt"
+  ],
+  "errors": []
+}

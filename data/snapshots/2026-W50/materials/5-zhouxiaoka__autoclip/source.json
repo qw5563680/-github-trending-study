@@ -1,0 +1,25 @@
+{
+  "full_name": "zhouxiaoka/autoclip",
+  "html_url": "https://github.com/zhouxiaoka/autoclip",
+  "fetched_at": "2026-12-07 10:11（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://autoclip.tv/",
+  "head_sha": "1ba4481e9cbbaa1b760fa8b1b6ef598d3aa5dc99",
+  "head_commit_date": "2026-12-07T01:45:10Z",
+  "head_commit_url": "https://github.com/zhouxiaoka/autoclip/commit/1ba4481e9cbbaa1b760fa8b1b6ef598d3aa5dc99",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/zhouxiaoka/autoclip/blob/main/README.md",
+    "sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+    "truncated": false
+  },
+  "latest_release": "v1.6.9",
+  "latest_release_date": "2026-12-06T02:04:42Z",
+  "latest_release_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.9",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}
