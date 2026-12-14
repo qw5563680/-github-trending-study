@@ -1,0 +1,25 @@
+{
+  "full_name": "jesdga95/basalt",
+  "html_url": "https://github.com/jesdga95/basalt",
+  "fetched_at": "2026-12-14 10:10（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://basaltllm.com",
+  "head_sha": "16917ab4852388d97dd2fe8da85284fef3a2c7f4",
+  "head_commit_date": "2026-12-14T01:51:05Z",
+  "head_commit_url": "https://github.com/jesdga95/basalt/commit/16917ab4852388d97dd2fe8da85284fef3a2c7f4",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/jesdga95/basalt/blob/main/README.md",
+    "sha": "2eb1bcf539c6a3ebcc2d30a700cc22d65b95b0f4",
+    "truncated": false
+  },
+  "latest_release": "v0.7.3",
+  "latest_release_date": "2026-12-11T01:54:08Z",
+  "latest_release_url": "https://github.com/jesdga95/basalt/releases/tag/v0.7.3",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

@@ -1,0 +1,100 @@
+{
+  "full_name": "magnitudedev/magnitude",
+  "html_url": "https://github.com/magnitudedev/magnitude",
+  "fetched_at": "2026-12-14 10:10（北京时间）",
+  "kind": "full",
+  "default_branch": "main",
+  "homepage": "https://magnitude.dev",
+  "head_sha": "9b0fad8977c7388588c5116c6eaa9b0848e8bdb1",
+  "head_commit_date": "2026-12-14T01:55:39Z",
+  "head_commit_url": "https://github.com/magnitudedev/magnitude/commit/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/magnitudedev/magnitude/blob/main/README.md",
+    "sha": "e05161570a67e78741fd4d9ac9f3a9650a681fa8",
+    "truncated": false
+  },
+  "latest_release": "@magnitudedev/cli@0.3.29",
+  "release_count_saved": 5,
+  "docs_saved": [
+    {
+      "saved_as": "docs/docs__get-started.mdx",
+      "original_path": "docs/get-started.mdx",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/docs/get-started.mdx"
+    },
+    {
+      "saved_as": "docs/docs__introduction.mdx",
+      "original_path": "docs/introduction.mdx",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/docs/introduction.mdx"
+    },
+    {
+      "saved_as": "docs/docs__api__overview.mdx",
+      "original_path": "docs/api/overview.mdx",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/docs/api/overview.mdx"
+    },
+    {
+      "saved_as": "docs/docs__integrations__overview.mdx",
+      "original_path": "docs/integrations/overview.mdx",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/docs/integrations/overview.mdx"
+    },
+    {
+      "saved_as": "docs/docs__faq.mdx",
+      "original_path": "docs/faq.mdx",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/docs/faq.mdx"
+    },
+    {
+      "saved_as": "docs/.changeset__fix-546-windows-installer-icons.md",
+      "original_path": ".changeset/fix-546-windows-installer-icons.md",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/.changeset/fix-546-windows-installer-icons.md"
+    },
+    {
+      "saved_as": "docs/.changeset__fix-windows-x64-installer-arm64-guard.md",
+      "original_path": ".changeset/fix-windows-x64-installer-arm64-guard.md",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/.changeset/fix-windows-x64-installer-arm64-guard.md"
+    },
+    {
+      "saved_as": "docs/assets__README.md",
+      "original_path": "assets/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/assets/README.md"
+    },
+    {
+      "saved_as": "docs/inference__README.md",
+      "original_path": "inference/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/inference/README.md"
+    },
+    {
+      "saved_as": "docs/packages__vcs__README.md",
+      "original_path": "packages/vcs/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/packages/vcs/README.md"
+    },
+    {
+      "saved_as": "docs/assets__hardware__README.md",
+      "original_path": "assets/hardware/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/assets/hardware/README.md"
+    },
+    {
+      "saved_as": "docs/integrations__pi__README.md",
+      "original_path": "integrations/pi/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/magnitudedev/magnitude/blob/9b0fad8977c7388588c5116c6eaa9b0848e8bdb1/integrations/pi/README.md"
+    }
+  ],
+  "files_saved": [
+    "repo.json",
+    "official-readme.md",
+    "releases.json",
+    "tree.txt"
+  ],
+  "errors": []
+}

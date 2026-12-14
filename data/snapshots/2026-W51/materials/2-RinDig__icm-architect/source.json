@@ -1,0 +1,22 @@
+{
+  "full_name": "RinDig/icm-architect",
+  "html_url": "https://github.com/RinDig/icm-architect",
+  "fetched_at": "2026-12-14 10:10（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "",
+  "head_sha": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+  "head_commit_date": "2026-10-24T02:19:43Z",
+  "head_commit_url": "https://github.com/RinDig/icm-architect/commit/8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/RinDig/icm-architect/blob/main/README.md",
+    "sha": "4363d15909d7bfb8769f596f96621808fb176021",
+    "truncated": false
+  },
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

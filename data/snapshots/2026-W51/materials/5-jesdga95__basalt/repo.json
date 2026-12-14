@@ -1,0 +1,16 @@
+{
+  "full_name": "jesdga95/basalt",
+  "html_url": "https://github.com/jesdga95/basalt",
+  "description": "Local inference engine optimized for NVIDIA Blackwell",
+  "homepage": "https://basaltllm.com",
+  "topics": [],
+  "license": "MIT",
+  "language": "C++",
+  "stargazers_count_api": 6812,
+  "forks_count_api": 1146,
+  "open_issues_count": 518,
+  "default_branch": "main",
+  "created_at": "2026-10-06T22:17:02Z",
+  "pushed_at": "2026-12-14T01:51:05Z",
+  "archived": false
+}

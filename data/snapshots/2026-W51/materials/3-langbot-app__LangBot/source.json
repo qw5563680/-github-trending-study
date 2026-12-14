@@ -1,0 +1,25 @@
+{
+  "full_name": "langbot-app/LangBot",
+  "html_url": "https://github.com/langbot-app/LangBot",
+  "fetched_at": "2026-12-14 10:10（北京时间）",
+  "kind": "medium",
+  "default_branch": "master",
+  "homepage": "https://space.langbot.app/cloud",
+  "head_sha": "d5f5f2611084fe13545567fa4ab072718f448bcb",
+  "head_commit_date": "2026-12-14T01:59:08Z",
+  "head_commit_url": "https://github.com/langbot-app/LangBot/commit/d5f5f2611084fe13545567fa4ab072718f448bcb",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/langbot-app/LangBot/blob/master/README.md",
+    "sha": "b390a2e752e86848fc5849f91635608090acebd7",
+    "truncated": false
+  },
+  "latest_release": "v4.12.2",
+  "latest_release_date": "2026-12-12T06:57:08Z",
+  "latest_release_url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.2",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}
