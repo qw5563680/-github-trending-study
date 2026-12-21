@@ -1,0 +1,25 @@
+{
+  "full_name": "twobirdsfly/Hentai-Park",
+  "html_url": "https://github.com/twobirdsfly/Hentai-Park",
+  "fetched_at": "2026-12-21 14:35（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "",
+  "head_sha": "25b6ab270feee4a5127b86b21c7a4b89e59355ce",
+  "head_commit_date": "2026-12-20T03:48:26Z",
+  "head_commit_url": "https://github.com/twobirdsfly/Hentai-Park/commit/25b6ab270feee4a5127b86b21c7a4b89e59355ce",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/twobirdsfly/Hentai-Park/blob/main/README.md",
+    "sha": "d47074db9dea75b4c5bdb626658c91068a8a04f5",
+    "truncated": false
+  },
+  "latest_release": "v0.17.5",
+  "latest_release_date": "2026-12-20T03:45:34Z",
+  "latest_release_url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.5",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

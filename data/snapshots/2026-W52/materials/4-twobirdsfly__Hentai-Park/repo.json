@@ -1,0 +1,16 @@
+{
+  "full_name": "twobirdsfly/Hentai-Park",
+  "html_url": "https://github.com/twobirdsfly/Hentai-Park",
+  "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "homepage": "",
+  "topics": [],
+  "license": "AGPL-3.0",
+  "language": "TypeScript",
+  "stargazers_count_api": 22063,
+  "forks_count_api": 2192,
+  "open_issues_count": 34,
+  "default_branch": "main",
+  "created_at": "2026-10-11T04:00:54Z",
+  "pushed_at": "2026-12-20T03:48:20Z",
+  "archived": false
+}

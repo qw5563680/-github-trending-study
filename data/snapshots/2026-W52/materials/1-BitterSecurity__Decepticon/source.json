@@ -1,0 +1,100 @@
+{
+  "full_name": "BitterSecurity/Decepticon",
+  "html_url": "https://github.com/BitterSecurity/Decepticon",
+  "fetched_at": "2026-12-21 14:35（北京时间）",
+  "kind": "full",
+  "default_branch": "main",
+  "homepage": "https://decepticon.red",
+  "head_sha": "5c02284eb3074067c5ef06eb6028d3f5b72d7baa",
+  "head_commit_date": "2026-12-21T05:00:28Z",
+  "head_commit_url": "https://github.com/BitterSecurity/Decepticon/commit/5c02284eb3074067c5ef06eb6028d3f5b72d7baa",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md",
+    "sha": "7b35b2cc1dce1fa629cb40058befb720e459e921",
+    "truncated": false
+  },
+  "latest_release": "v2.2.2",
+  "release_count_saved": 5,
+  "docs_saved": [
+    {
+      "saved_as": "docs/docs__getting-started.md",
+      "original_path": "docs/getting-started.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/getting-started.md"
+    },
+    {
+      "saved_as": "docs/docs__library-usage.md",
+      "original_path": "docs/library-usage.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/library-usage.md"
+    },
+    {
+      "saved_as": "docs/docs__verification__skill-install-sources-20261111.md",
+      "original_path": "docs/verification/skill-install-sources-20261111.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/verification/skill-install-sources-20261111.md"
+    },
+    {
+      "saved_as": "docs/docs__adr__0018-safe-uninstall-workspace-preservation.md",
+      "original_path": "docs/adr/0018-safe-uninstall-workspace-preservation.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/adr/0018-safe-uninstall-workspace-preservation.md"
+    },
+    {
+      "saved_as": "docs/docs__setup-guide.md",
+      "original_path": "docs/setup-guide.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/setup-guide.md"
+    },
+    {
+      "saved_as": "docs/docs__e2e-testing-guide.md",
+      "original_path": "docs/e2e-testing-guide.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/e2e-testing-guide.md"
+    },
+    {
+      "saved_as": "docs/docs__plugin-author-guide.md",
+      "original_path": "docs/plugin-author-guide.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/plugin-author-guide.md"
+    },
+    {
+      "saved_as": "docs/docs__library-consumer-guide.md",
+      "original_path": "docs/library-consumer-guide.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/library-consumer-guide.md"
+    },
+    {
+      "saved_as": "docs/docs__README.md",
+      "original_path": "docs/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/README.md"
+    },
+    {
+      "saved_as": "docs/examples__README.md",
+      "original_path": "examples/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/examples/README.md"
+    },
+    {
+      "saved_as": "docs/docs__verification__changelog-pagination-20261217.md",
+      "original_path": "docs/verification/changelog-pagination-20261217.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/docs/verification/changelog-pagination-20261217.md"
+    },
+    {
+      "saved_as": "docs/README_KO.md",
+      "original_path": "README_KO.md",
+      "truncated": false,
+      "html_url": "https://github.com/BitterSecurity/Decepticon/blob/5c02284eb3074067c5ef06eb6028d3f5b72d7baa/README_KO.md"
+    }
+  ],
+  "files_saved": [
+    "repo.json",
+    "official-readme.md",
+    "releases.json",
+    "tree.txt"
+  ],
+  "errors": []
+}

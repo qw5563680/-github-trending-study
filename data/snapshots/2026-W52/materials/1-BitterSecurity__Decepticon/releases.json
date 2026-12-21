@@ -1,0 +1,47 @@
+[
+  {
+    "tag_name": "v2.2.2",
+    "name": "v2.2.2",
+    "published_at": "2026-10-28T05:56:43Z",
+    "html_url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v2.2.2",
+    "prerelease": false,
+    "body": "## Changelog\n* d839e0ab97f554c7b8ad0b16173def499bd24d5f Merge pull request #1136 from BitterSecurity/chore/sandbox-lean-images-20261028\n\n",
+    "body_truncated": false
+  },
+  {
+    "tag_name": "v2.2.1",
+    "name": "v2.2.1",
+    "published_at": "2026-10-27T09:09:11Z",
+    "html_url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v2.2.1",
+    "prerelease": false,
+    "body": "## Decepticon 2.2.1 — Patch\n\nCompatible corrections to existing behavior (Patch per RELEASE.md §1). No interface changes, no upgrade notes.\n\n### Fixes\n\n- **Async engagement runs crash on 2.2.0** ([#1130](https://github.com/BitterSecurity/Decepticon/pull/1130)): `StepBudgetMiddleware` implemented only the sync `wrap_model_call`, so every run in an asynchronous context (LangGraph background runs — MCP `decepticon_start_engagement`, Desktop/serve path) died in the `model` node with `NotImplementedError: Asynchronous implementation of awrap_model_call is not available` before the first model call (~1.2 s observed). Adds `awrap_model_call` with a shared `_budget_note` helper so sync and async paths stay identical; async unit tests mirror the sync budget cases.\n\n- **Edge-less OPPLANs lock dispatch** ([#1131](https://github.com/BitterSecurity/Decepticon/pull/1131)): plans whose executable leaves declare no `blocked_by`/`any_of`/`required_fact_ids` edge into prerequisite stages committed successfully and then blocked every objective transition and specialist dispatch with `workflow prerequisite stage incomplete on dependency path: <stage>` — unrecoverable at run time (completed objectives are immutable). `validate_workflow_plan` now rejects such plans at commit time with an actionable message. The proof gate's reachable-leaf semantics are unchanged.\n\n### Verification (measured)\n\n- Reproduced on a live 2.2.0 docker stack: `start_engagement` failed in ~1.2 s (traceback in #1130); with #1130 applied the same call ran 158 messages / 13 min through the planning phase.\n- #1131's failure observed live: completed scope objective, then every discovery-stage dispatch rejected; zero target-facing requests issued (recorded in `events.jsonl`).\n- PR CI green on both (#1130: 29 checks; #1131: 29 checks); main CI green on `96b7086` (CI + Security + OpenSSF Scorecard).\n- Candidate launcher `decepticon-linux-amd64`: `checksums.txt` match, `--version` → `Decepticon 2.2.1`.\n- `ghcr.io/bittersecurity/decepticon-langgraph:2.2.1` verified to contain both fixes.\n- PyPI: `decepticon-core`, `decepticon`, `decepticon-sdk` at 2.2.1 (wheel + sdist each), confirmed via pypi.org JSON API.\n- 8 image versions/platforms built, manifest-merged, Cosign-signed with CycloneDX SBOMs; `image-digests.txt` attached; `:latest` promoted.\n\n### Known limitations\n\n- Search-runtime `finalize_search` did not accept the committed closeout resolution during a live closeout run (step-budget exhaustion at 387/400) — terminal receipt ceremony mismatch, follow-up issue.\n- OPPLANs committed before #1131 without declared edges: repair by committing `blocked_by` edges onto PENDING objectives (commit accepts edge additions to PENDING objectives; status changes go through `update_objective`).\n\n**Included PRs**: #1130, #1131 — Tag `v2.2.1` @ `96b7086`.\n",
+    "body_truncated": false
+  },
+  {
+    "tag_name": "v2.2.0",
+    "name": "v2.2.0",
+    "published_at": "2026-10-27T05:10:16Z",
+    "html_url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v2.2.0",
+    "prerelease": false,
+    "body": "## Changelog\n* 0b229b4adf7509530e1a6434d50a3e6bdf94273d Merge pull request #1127 from BitterSecurity/feat/blue-extra-reland\n\n",
+    "body_truncated": false
+  },
+  {
+    "tag_name": "v2.1.1",
+    "name": "v2.1.1",
+    "published_at": "2026-10-26T07:16:10Z",
+    "html_url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v2.1.1",
+    "prerelease": false,
+    "body": "## Changelog\n* 8fdb3bb2f636abc3636ec310ea7dd273c6897f9d Merge pull request #1109 from BitterSecurity/fix/sandbox-pip-apt-certifi\n\n",
+    "body_truncated": false
+  },
+  {
+    "tag_name": "v2.0.0",
+    "name": "Decepticon 2.0.0",
+    "published_at": "2026-10-26T00:22:53Z",
+    "html_url": "https://github.com/BitterSecurity/Decepticon/releases/tag/v2.0.0",
+    "prerelease": false,
+    "body": "# Decepticon 2.0.0\n\nThe terminal now has a fixed conversation/composer layout, mouse controls and a clear graphite/silver status band. Greetings and status questions no longer become unsolicited assessment runs.\n\n## Upgrade and compatibility\n\n`/resume` now opens saved sessions, including while paused. Select a conversation, then send a message to continue. `/resume <thread-id>` restores an explicit conversation. The old `/resume [message]` pause-feedback meaning is replaced: send feedback directly in the composer. `/answer` returns to a pending structured question. This advertised command change makes this a **major** release under [RELEASE.md](https://github.com/BitterSecurity/Decepticon/blob/v2.0.0/RELEASE.md).\n\nExisting engagements, saved conversations and database formats are retained; no reset or data migration is needed. Python import aliases remain available and deprecated. Upgrade with `decepticon update --channel latest`, then restart the OSS CLI.\n\n## Changes\n\n- Fullscreen interactive terminals: click model/session/menu controls, place the input caret, scroll history with wheel/PgUp/PgDn, follow latest and expand tool results. Keyboard controls remain available. Use `--no-alt-screen` or `/tui inline` for native scrollback, and `--no-mouse` or `/mouse off` for native selection. Unicode/wrapped drafts and external-editor return preserve input state. [#1097](https://github.com/BitterSecurity/Decepticon/pull/1097)\n- Unify first-launch Go prompts, inherited text and conversation controls around neutral surfaces. Group session/model/connection, observed route, requested effort, approximate context and compaction state in a visible footer. [#1097](https://github.com/BitterSecurity/Decepticon/pull/1097)\n- Refresh approval from current trusted, bound launch context on resume, including revocation. Expose canonical OPPLAN enums/integer priorities; stop replaying main-model failures as compaction failures. [#1096](https://github.com/BitterSecurity/Decepticon/pull/1096)\n- Separate conversation completion from assessment completion. Preserve pending work and terminal receipts during greetings/status/questions; keep evidence, review, budget and resume guards for assessment work and explicit autonomous search. [#1099](https://github.com/BitterSecurity/Decepticon/pull/1099)\n- Explain upstream cybersecurity/content-policy refusals without misleading authentication-priority advice or router dumps. Provider access remains provider-controlled. [#1095](https://github.com/BitterSecurity/Decepticon/pull/1095)\n- Isolate configured-developer credential tests and stabilize the macOS port-recovery fixture. [#1098](https://github.com/BitterSecurity/Decepticon/pull/1098), [#1097](https://github.com/BitterSecurity/Decepticon/pull/1097)\n\n## Verification\n\nSource checks include full Python coverage, CLI/Go/Web/Worker suites and production builds; final-source CI/security must pass before tagging. Actual WSL launcher → engagement → compiled CLI → real `auth/gpt-5.6-sol` responses verify greeting-only behavior, stale approval restoration and saved-session continuation. Same-volume restart preserved conversations, files and ports. Real Docker recovery moved occupied 7474 to 7476, returned HTTP 200 and retained the selected port on restart.\n\nThe actual downloaded 2.0.0 launcher and versioned CLI/backend images passed the same real-model flow: two greetings without tools, saved-session restoration without dispatch, refreshed stale approval and continuation returning `INTERACTIVE-RESUME-OK`, exit zero. The source-to-candidate upgrade preserved all three prior threads, 27 messages, four workspace file hashes and host ports. Six launcher checksums, three PyPI distributions, config/skill manifests and all eight image digests/platforms, keyless signatures and CycloneDX SBOM artifacts were independently verified. Sandbox’s oversized SBOM uses OCI attestation without Rekor upload; its image signature verifies normally. Publication/channel verification is performed after the protected publish job completes.\n\nThe renderer mounts visible rows; retained history/cache can still grow. Custom drag selection, clipboard ownership and automatic URL opening are not implemented. Native Windows/macOS product acceptance is not claimed by the WSL checks. [Research and interaction limits](https://github.com/BitterSecurity/Decepticon/blob/v2.0.0/docs/research/2026-10-26-terminal-interactions.md).\n",
+    "body_truncated": false
+  }
+]

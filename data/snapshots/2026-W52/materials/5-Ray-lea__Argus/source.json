@@ -1,0 +1,25 @@
+{
+  "full_name": "Ray-lea/Argus",
+  "html_url": "https://github.com/Ray-lea/Argus",
+  "fetched_at": "2026-12-21 14:35（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://argustask.com",
+  "head_sha": "d84bc65d13a9d30c54effa236b434734a84657ca",
+  "head_commit_date": "2026-12-21T04:37:23Z",
+  "head_commit_url": "https://github.com/Ray-lea/Argus/commit/d84bc65d13a9d30c54effa236b434734a84657ca",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/Ray-lea/Argus/blob/main/README.md",
+    "sha": "0b27a5ae81263aca69c4f1b7bb63a8324fe76438",
+    "truncated": false
+  },
+  "latest_release": "v0.9.1",
+  "latest_release_date": "2026-12-17T20:01:33Z",
+  "latest_release_url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.1",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}
