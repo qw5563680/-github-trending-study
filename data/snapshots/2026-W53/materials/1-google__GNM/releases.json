@@ -1,0 +1,20 @@
+[
+  {
+    "tag_name": "website-assets",
+    "name": "Website Media Assets",
+    "published_at": "2026-12-17T17:34:55Z",
+    "html_url": "https://github.com/google/GNM/releases/tag/website-assets",
+    "prerelease": true,
+    "body": "Webpage media assets.",
+    "body_truncated": false
+  },
+  {
+    "tag_name": "openxr-avatars-v1",
+    "name": "OpenXR Demo Avatars (glTF 2.0)",
+    "published_at": "2026-12-16T15:21:40Z",
+    "html_url": "https://github.com/google/GNM/releases/tag/openxr-avatars-v1",
+    "prerelease": true,
+    "body": "Pre-converted compact glTF 2.0 (.glb) rigged avatars with 68 XR_ANDROID_face_tracking OpenXR blendshapes and neck/eye skinning weights.\r\n\r\n**Files**\r\n\r\n- avatar1.glb (3.8 MiB)\r\n- avatar2.glb (3.7 MiB)\r\n- avatar3.glb (3.0 MiB)\r\n- avatar4.glb (3.3 MiB)\r\n\r\n**Usage**\r\n\r\nbash\r\ncurl -LO https://github.com/google/GNM/releases/download/openxr-avatars-v1/avatar1.glb\r\n\r\n**Attribution and License**\r\n\r\nConverted from Avatar1.fbx–Avatar4.fbx in [android/xr-unity-samples](https://github.com/android/xr-unity-samples/tree/main/AndroidXRUnitySamples/Assets/AndroidXRUnitySamples/AvatarMirror/Models/Avatars) (AvatarMirror), licensed under the Apache License 2.0.",
+    "body_truncated": false
+  }
+]

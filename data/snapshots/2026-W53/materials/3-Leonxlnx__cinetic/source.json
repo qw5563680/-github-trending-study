@@ -1,0 +1,25 @@
+{
+  "full_name": "Leonxlnx/cinetic",
+  "html_url": "https://github.com/Leonxlnx/cinetic",
+  "fetched_at": "2026-12-28 10:10（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "",
+  "head_sha": "07e41b240ad41e3831732b2257e491882b6c4ef3",
+  "head_commit_date": "2026-12-26T18:23:55Z",
+  "head_commit_url": "https://github.com/Leonxlnx/cinetic/commit/07e41b240ad41e3831732b2257e491882b6c4ef3",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
+    "sha": "690f3e1e4d26ee53d61e71c1e2e9628b2f651025",
+    "truncated": false
+  },
+  "latest_release": "v3.1.0",
+  "latest_release_date": "2026-12-26T18:28:59Z",
+  "latest_release_url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.1.0",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

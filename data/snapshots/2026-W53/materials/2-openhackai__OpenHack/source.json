@@ -1,0 +1,25 @@
+{
+  "full_name": "openhackai/OpenHack",
+  "html_url": "https://github.com/openhackai/OpenHack",
+  "fetched_at": "2026-12-28 10:10（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://openhack.com",
+  "head_sha": "4204fad3a37d3714e378f8d6c07e3db4c98c54e6",
+  "head_commit_date": "2026-12-27T16:37:11Z",
+  "head_commit_url": "https://github.com/openhackai/OpenHack/commit/4204fad3a37d3714e378f8d6c07e3db4c98c54e6",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/openhackai/OpenHack/blob/main/README.md",
+    "sha": "848a56f0b401ea6c1578990ecb8a55bf6211716a",
+    "truncated": false
+  },
+  "latest_release": "v2.1.1",
+  "latest_release_date": "2026-12-18T23:43:48Z",
+  "latest_release_url": "https://github.com/openhackai/OpenHack/releases/tag/v2.1.1",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

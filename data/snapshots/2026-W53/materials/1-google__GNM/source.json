@@ -1,0 +1,52 @@
+{
+  "full_name": "google/GNM",
+  "html_url": "https://github.com/google/GNM",
+  "fetched_at": "2026-12-28 10:10（北京时间）",
+  "kind": "full",
+  "default_branch": "main",
+  "homepage": "https://google.github.io/GNM/",
+  "head_sha": "69a73d4e70c0daacdb2af9e71cc8e52260868781",
+  "head_commit_date": "2026-12-21T22:17:48Z",
+  "head_commit_url": "https://github.com/google/GNM/commit/69a73d4e70c0daacdb2af9e71cc8e52260868781",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/google/GNM/blob/main/README.md",
+    "sha": "3ca96db0b31f819d49d0e70bddfb53f72d02b50c",
+    "truncated": false
+  },
+  "latest_release": "website-assets",
+  "release_count_saved": 2,
+  "docs_saved": [
+    {
+      "saved_as": "docs/gnm__shape__README.md",
+      "original_path": "gnm/shape/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/google/GNM/blob/69a73d4e70c0daacdb2af9e71cc8e52260868781/gnm/shape/README.md"
+    },
+    {
+      "saved_as": "docs/gnm__prediction__README.md",
+      "original_path": "gnm/prediction/README.md",
+      "truncated": false,
+      "html_url": "https://github.com/google/GNM/blob/69a73d4e70c0daacdb2af9e71cc8e52260868781/gnm/prediction/README.md"
+    },
+    {
+      "saved_as": "docs/gnm__shape__README_BODY.md",
+      "original_path": "gnm/shape/README_BODY.md",
+      "truncated": false,
+      "html_url": "https://github.com/google/GNM/blob/69a73d4e70c0daacdb2af9e71cc8e52260868781/gnm/shape/README_BODY.md"
+    },
+    {
+      "saved_as": "docs/gnm__shape__README_HEAD.md",
+      "original_path": "gnm/shape/README_HEAD.md",
+      "truncated": false,
+      "html_url": "https://github.com/google/GNM/blob/69a73d4e70c0daacdb2af9e71cc8e52260868781/gnm/shape/README_HEAD.md"
+    }
+  ],
+  "files_saved": [
+    "repo.json",
+    "official-readme.md",
+    "releases.json",
+    "tree.txt"
+  ],
+  "errors": []
+}

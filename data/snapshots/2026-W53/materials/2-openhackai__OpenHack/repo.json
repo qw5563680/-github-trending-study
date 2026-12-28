@@ -1,0 +1,25 @@
+{
+  "full_name": "openhackai/OpenHack",
+  "html_url": "https://github.com/openhackai/OpenHack",
+  "description": "The #1 Open Source Pentest Harness",
+  "homepage": "https://openhack.com",
+  "topics": [
+    "agents",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "llm",
+    "pentest",
+    "sast",
+    "security"
+  ],
+  "license": "AGPL-3.0",
+  "language": "TypeScript",
+  "stargazers_count_api": 6246,
+  "forks_count_api": 942,
+  "open_issues_count": 98,
+  "default_branch": "main",
+  "created_at": "2026-05-23T06:52:21Z",
+  "pushed_at": "2026-12-27T16:37:11Z",
+  "archived": false
+}

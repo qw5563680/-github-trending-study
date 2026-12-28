@@ -1,0 +1,22 @@
+{
+  "full_name": "deepseek-ai/3FS",
+  "html_url": "https://github.com/deepseek-ai/3FS",
+  "fetched_at": "2026-12-28 10:10（北京时间）",
+  "kind": "medium",
+  "default_branch": "vnext",
+  "homepage": "",
+  "head_sha": "20e7166e210ee281e4a9994f148545c1e6a21006",
+  "head_commit_date": "2026-12-25T06:24:54Z",
+  "head_commit_url": "https://github.com/deepseek-ai/3FS/commit/20e7166e210ee281e4a9994f148545c1e6a21006",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/deepseek-ai/3FS/blob/vnext/README.md",
+    "sha": "2fa56366a65d1389e9c7d3207a6f093d10926342",
+    "truncated": false
+  },
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}

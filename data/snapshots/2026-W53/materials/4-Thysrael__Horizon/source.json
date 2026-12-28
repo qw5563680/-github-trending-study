@@ -1,0 +1,25 @@
+{
+  "full_name": "Thysrael/Horizon",
+  "html_url": "https://github.com/Thysrael/Horizon",
+  "fetched_at": "2026-12-28 10:10（北京时间）",
+  "kind": "medium",
+  "default_branch": "main",
+  "homepage": "https://www.horizon1123.top",
+  "head_sha": "c9e1a7323492c549348db213dee7907b706620b4",
+  "head_commit_date": "2026-12-27T16:09:08Z",
+  "head_commit_url": "https://github.com/Thysrael/Horizon/commit/c9e1a7323492c549348db213dee7907b706620b4",
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
+    "sha": "aa20b9427c6aa0b1384af742c88a3c25beffa95a",
+    "truncated": false
+  },
+  "latest_release": "v2.0.0",
+  "latest_release_date": "2026-12-24T07:45:41Z",
+  "latest_release_url": "https://github.com/Thysrael/Horizon/releases/tag/v2.0.0",
+  "files_saved": [
+    "repo.json",
+    "official-readme.md"
+  ],
+  "errors": []
+}
